@@ -11,6 +11,12 @@ nmap <leader>bp <Plug>ToggleProjectWorkbench
 ```
 3. Added support to set your own path to store all the markdown files (Look at README on how to set a custom path)
 4. Added support to set the border for the workbench (Look at README on what's the available option)
+5. Combined the function to `add or toggle` checkbox.
+```vim
+" No longer need another mapping to add a checkbox on a line
+" The mapping below does the job for you by adding or toggling the checkbox
+nmap <leader><CR> <Plug>WorkbenchToggleCheckbox
+```
 
 ## Breaking changes
 1. I decided to have a higher-level folder to store all the nvim-workbench related folders.
